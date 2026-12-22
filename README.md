@@ -30,6 +30,8 @@ Ogni passaggio finisce con un messaggio che dice cosa è arrivato, cosa è cambi
 
 ![Il montaggio in REAPER](presentazione/2-in-reaper.png)
 
+**Anteprime delle scene:** le scene fino a 60 secondi e le foto mostrano un'immagine direttamente sull'elemento, insieme a maniglie e sfumature. I filmati più lunghi, o un video unico, hanno sopra una traccia muta «Miniature» con una striscia di fotogrammi. Nel video guida e nell'animazione si vede ancora la versione precedente, con la striscia per tutte le scene.
+
 ## Cosa passa e cosa no
 
 **Da Resolve a REAPER passano:** clip video, foto e audio al loro posto, tagli, velocità costanti, dissolvenze e sfumature, volumi delle clip, marcatori, nomi delle tracce, fotogrammi al secondo e misure del video.
@@ -52,7 +54,7 @@ Ogni passaggio finisce con un messaggio che dice cosa è arrivato, cosa è cambi
 
 - **Windows 10 o 11** a 64 bit
 - **DaVinci Resolve 20** o più nuovo. Provato con **20.3 gratuita**; con la versione Studio e con versioni precedenti non è stato provato
-- **REAPER 7** a 64 bit. Provato con la **7.11**
+- **REAPER 7** a 64 bit. Provato con la **7.11** (le anteprime anche con la 7.86)
 - **ffmpeg.exe**, facoltativo: serve solo per le **anteprime delle scene** in REAPER. Va messo nella cartella `UserPlugins` di REAPER (in REAPER: Options > Show REAPER resource path) oppure nel PATH. Senza, tutto il resto funziona
 
 Non servono Python, SWS o ReaPack.

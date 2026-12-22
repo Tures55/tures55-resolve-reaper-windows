@@ -30,6 +30,8 @@ Each step ends with a message saying what arrived, what changed and what does no
 
 ![The edit in REAPER](presentazione/2-in-reaper.png)
 
+**Scene thumbnails:** scenes up to 60 seconds and photos show a picture right on the item, together with handles and fades. Longer clips, or a single video, have a muted "Miniature" track above them with a strip of frames. The video guide and the animation still show the previous version, with the strip for every scene.
+
 ## What is carried over and what is not
 
 **From Resolve to REAPER:** video, photo and audio clips in place, cuts, constant speeds, dissolves and fades, clip volumes, markers, track names, frame rate and video size.
@@ -52,7 +54,7 @@ Each step ends with a message saying what arrived, what changed and what does no
 
 - **Windows 10 or 11**, 64-bit
 - **DaVinci Resolve 20** or newer. Tested with **20.3 free**; the Studio version and older versions have not been tested
-- **REAPER 7**, 64-bit. Tested with **7.11**
+- **REAPER 7**, 64-bit. Tested with **7.11** (thumbnails also with 7.86)
 - **ffmpeg.exe**, optional: only for the **scene thumbnails** in REAPER. Put it in REAPER's `UserPlugins` folder (in REAPER: Options > Show REAPER resource path) or in the PATH. Everything else works without it
 
 Python, SWS and ReaPack are not needed.
