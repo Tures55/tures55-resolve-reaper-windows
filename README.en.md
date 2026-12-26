@@ -54,7 +54,7 @@ Each step ends with a message saying what arrived, what changed and what does no
 
 - **Windows 10 or 11**, 64-bit
 - **DaVinci Resolve 20** or newer. Tested with **20.3 free**; the Studio version and older versions have not been tested
-- **REAPER 7**, 64-bit. Tested with **7.11** (thumbnails also with 7.86)
+- **REAPER 7**, 64-bit. Tested with **7.11** and **7.86**
 - **ffmpeg.exe**, optional: only for the **scene thumbnails** in REAPER. Put it in REAPER's `UserPlugins` folder (in REAPER: Options > Show REAPER resource path) or in the PATH. Everything else works without it
 
 Python, SWS and ReaPack are not needed.

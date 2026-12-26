@@ -54,7 +54,7 @@ Ogni passaggio finisce con un messaggio che dice cosa è arrivato, cosa è cambi
 
 - **Windows 10 o 11** a 64 bit
 - **DaVinci Resolve 20** o più nuovo. Provato con **20.3 gratuita**; con la versione Studio e con versioni precedenti non è stato provato
-- **REAPER 7** a 64 bit. Provato con la **7.11** (le anteprime anche con la 7.86)
+- **REAPER 7** a 64 bit. Provato con la **7.11** e la **7.86**
 - **ffmpeg.exe**, facoltativo: serve solo per le **anteprime delle scene** in REAPER. Va messo nella cartella `UserPlugins` di REAPER (in REAPER: Options > Show REAPER resource path) oppure nel PATH. Senza, tutto il resto funziona
 
 Non servono Python, SWS o ReaPack.
