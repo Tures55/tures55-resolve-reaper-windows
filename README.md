@@ -73,6 +73,12 @@ Non servono Python, SWS o ReaPack.
 
 Le copie portatili di REAPER sono previste ma non ancora provate a fondo.
 
+## Conteggio anonimo dei computer
+
+Una volta al giorno il programma scarica un file di pochi byte da GitHub: serve solo a contare quanti computer lo usano. Non manda nomi, codici o contenuti. Come per ogni scaricamento, GitHub vede l'indirizzo Internet; noi vediamo solo il totale.
+
+Succede solo quando usi una voce del ponte, mai da solo in sottofondo. È acceso di serie. **Per spegnerlo** (o riaccenderlo) apri di nuovo il Setup e togli il segno da «Conteggio anonimo dei computer»: la scelta resta anche negli aggiornamenti. Senza Internet il conteggio salta e il ponte funziona lo stesso.
+
 ## Dove finiscono i lavori
 
 In una cartella nuova per ogni invio, con nome della timeline, data e ora, dentro la cartella dei progetti impostata in REAPER o, se non c'è, in `Documenti\REAPER Media`. I tuoi video non vengono copiati né modificati. Non spostare la cartella prima di aver fatto il ritorno.

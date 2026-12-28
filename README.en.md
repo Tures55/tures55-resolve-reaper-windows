@@ -73,6 +73,12 @@ Python, SWS and ReaPack are not needed.
 
 Portable REAPER copies are supported but not thoroughly tested yet.
 
+## Anonymous computer count
+
+Once a day the program downloads a tiny file from GitHub, only to count how many computers use it. It sends no names, identifiers or content. As with any download, GitHub sees the Internet address; we only see the total.
+
+It only happens when you use one of the bridge's menu items, never by itself in the background. It is on by default. **To turn it off** (or on again) open the Setup again and untick "Anonymous computer count": your choice is kept in updates. Without Internet the count is skipped and the bridge works just the same.
+
 ## Where your work goes
 
 In a new folder for each send, named after the timeline, date and time, inside the project folder set in REAPER or, if none is set, in `Documents\REAPER Media`. Your videos are neither copied nor modified. Do not move the folder before bringing the work back.
